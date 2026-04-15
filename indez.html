@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feria de la Fisica 2026 - CECyT 11</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .science-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+
+        .loading-spinner {
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: #fff;
+            width: 20px;
+            height: 20px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 glass-card py-4 shadow-sm">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-800 flex items-center gap-2">
+                <span>🔬</span> Feria de la Fisica 
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#inicio" class="hover:text-blue-600 transition">Inicio</a>
+                <a href="#detalles" class="hover:text-blue-600 transition">Detalles</a>
+                <a href="#cronograma" class="hover:text-blue-600 transition">Cronograma</a>
+                <a href="#registro" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">Registrarse</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="pt-32 pb-20 science-gradient text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Explora el Mañana, Hoy</h1>
+            <p class="text-xl md:text-2xl mb-10 text-blue-100 max-w-2xl mx-auto">
+                Únete a la mayor exhibición de talento estudiantil. Un espacio para mentes curiosas y proyectos revolucionarios.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="bg-white/10 px-6 py-3 rounded-lg backdrop-blur-md">
+                    <span class="block text-sm opacity-80">Fecha</span>
+                    <span class="font-bold">29 de Abril, 2026</span>
+                </div>
+                <div class="bg-white/10 px-6 py-3 rounded-lg backdrop-blur-md">
+                    <span class="block text-sm opacity-80">Lugar</span>
+                    <span class="font-bold">CECyT N° 11 "Wilfrido Massieu"</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detalles del Evento -->
+    <section id="detalles" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 text-slate-800 italic">¿De qué trata nuestra Feria de la Física?</h2>
+                    <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+                        Nuestra feria es una plataforma interactiva donde se promueve el aprendizaje significativo del electromagnetismo mediante el diseño, construcción y exposición de prototipos experimentales elaborados por estudiantes de nivel medio superior del CECyT No. 11. La Feria de la Física busca fortalecer el pensamiento científico, la creatividad, el trabajo colaborativo y la aplicación práctica de los conceptos teóricos vistos en el aula, fomentando el interés por la ciencia, la tecnología y la ingeniería, así como el desarrollo de habilidades experimentales, comunicativas y de divulgación científica en un entorno académico participativo.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-blue-100 p-2 rounded-full text-blue-600">✓</div>
+                            <p><strong>Categorías diversas:</strong> Electromagnetismo, leyes de fisica, magnetismo entre otras.</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-blue-100 p-2 rounded-full text-blue-600">✓</div>
+                            <p><strong>Premios:</strong> Premio sorpresa para los ganadores.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=800" alt="Experimento de física" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cronograma -->
+    <section id="cronograma" class="py-20 bg-blue-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Agenda del Evento</h2>
+            <div class="max-w-3xl mx-auto space-y-6">
+                <div class="glass-card p-6 rounded-xl flex gap-6">
+                    <div class="text-blue-600 font-bold text-xl shrink-0">10:00 AM - 10:30 AM</div>
+                    <div>
+                        <h3 class="font-bold text-lg">Inauguración</h3>
+                        <p class="text-slate-600">Palabras de bienvenida y presentación de autoridades.</p>
+                    </div>
+                </div>
+                <div class="glass-card p-6 rounded-xl flex gap-6">
+                    <div class="text-blue-600 font-bold text-xl shrink-0">10:30 AM - 11:30 AM</div>
+                    <div>
+                        <h3 class="font-bold text-lg">Exposición de prototipos</h3>
+                        <p class="text-slate-600">Presentacion de los prototipos.</p>
+                    </div>
+                </div>
+                <div class="glass-card p-6 rounded-xl flex gap-6">
+                    <div class="text-blue-600 font-bold text-xl shrink-0">11:30 AM - 12:30 AM</div>
+                    <div>
+                        <h3 class="font-bold text-lg">Demostracion experimental</h3>
+                        <p class="text-slate-600">Se haran las demostraciones visuales.</p>
+            </div>
+        </div>
+        <div class="glass-card p-6 rounded-xl flex gap-6">
+                    <div class="text-blue-600 font-bold text-xl shrink-0">12:30 AM - 13:00 PM</div>
+                    <div>
+                        <h3 class="font-bold text-lg">Deliberacion de los jueces</h3>
+                        <p class="text-slate-600">Voto de los jueces </p>
+                        </div>
+        </div>
+        <div class="glass-card p-6 rounded-xl flex gap-6">
+                    <div class="text-blue-600 font-bold text-xl shrink-0">13:00 PM - 13:30 PM</div>
+                    <div>
+                        <h3 class="font-bold text-lg">Exposición de prototipos</h3>
+                        <p class="text-slate-600">Presentación y evaluación de los proyectos estudiantiles.</p>
+    </section>
+
+    <!-- Formulario de Registro con Almacenamiento -->
+    <section id="registro" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-2xl mx-auto glass-card p-10 rounded-3xl shadow-xl">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold mb-2">Formulario de Registro</h2>
+                    <p class="text-slate-500 text-sm italic">Tus datos se guardarán de forma segura en la nube.</p>
+                </div>
+                
+                <form id="scienceForm" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-slate-700">Nombre completo de los participantes</label>
+                            <input type="text" id="nombre" name="nombre" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-blue-500 outline-none transition" placeholder="Nombre" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-slate-700">Correo Electrónico</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-blue-500 outline-none transition" placeholder="correo@ejemplo.com" required>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 text-slate-700">Tipo de Participación</label>
+                        <select id="participacion" name="participacion" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-blue-500 outline-none">
+                            <option value="expositor">Expositor (Presentar Proyecto)</option>
+                            <option value="asistente">Asistente (Visitante)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 text-slate-700">Nombre del Proyecto </label>
+                        <input type="text" id="proyecto" name="proyecto" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Nombre de tu prototipo">
+                    </div>
+
+                    <button type="submit" id="submitBtn" class="w-full bg-blue-600 text-white font-bold py-4 rounded-xl hover:bg-blue-700 transform hover:scale-[1.02] transition shadow-lg flex justify-center items-center gap-3">
+                        <span>Confirmar Registro</span>
+                        <div id="loader" class="loading-spinner hidden"></div>
+                    </button>
+                </form>
+                
+                <div id="successMessage" class="hidden mt-6 p-6 bg-green-50 border border-green-200 text-green-700 rounded-xl text-center">
+                    <div class="text-3xl mb-2">✅</div>
+                    <p class="font-bold text-lg">¡Registro Exitoso!</p>
+                    <p class="text-sm">Tus datos han sido guardados en la base de datos de la feria.</p>
+                    <button onclick="location.reload()" class="mt-4 text-sm text-green-600 underline">Registrar a otra persona</button>
+                </div>
+
+                <div id="errorMessage" class="hidden mt-6 p-4 bg-red-50 border border-red-200 text-red-700 rounded-xl text-center text-sm">
+                    Hubo un problema al guardar los datos. Por favor, intenta de nuevo.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 bg-slate-900 text-slate-400 text-center">
+        <div class="container mx-auto px-6">
+            <p>© 2026 Feria de la Física - (Academia de fisica) CECyT 11 Wilfrido Massieu.</p>
+        </div>
+    </footer>
+
+    <!-- Firebase SDK e Implementación -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Configuración proporcionada por el entorno
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'feria-fisica-2026';
+
+        let currentUser = null;
+
+        // Autenticación anónima para permitir escritura
+        const initAuth = async () => {
+            try {
+                await signInAnonymously(auth);
+            } catch (error) {
+                console.error("Error de autenticación:", error);
+            }
+        };
+
+        onAuthStateChanged(auth, (user) => {
+            currentUser = user;
+        });
+
+        initAuth();
+
+        // Manejo del Formulario
+        const form = document.getElementById('scienceForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const loader = document.getElementById('loader');
+        const successMsg = document.getElementById('successMessage');
+        const errorMsg = document.getElementById('errorMessage');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            if (!currentUser) {
+                alert("Esperando conexión segura... Intenta de nuevo en un segundo.");
+                return;
+            }
+
+            // UI State: Cargando
+            submitBtn.disabled = true;
+            loader.classList.remove('hidden');
+            errorMsg.classList.add('hidden');
+
+            // Recopilar datos
+            const registroData = {
+                nombre: document.getElementById('nombre').value,
+                email: document.getElementById('email').value,
+                participacion: document.getElementById('participacion').value,
+                proyecto: document.getElementById('proyecto').value || "N/A",
+                timestamp: serverTimestamp(),
+                userId: currentUser.uid
+            };
+
+            try {
+                // Guardar en Firestore siguiendo la REGLA 1 de rutas
+                // Ruta: /artifacts/{appId}/public/data/registros
+                const registrosRef = collection(db, 'artifacts', appId, 'public', 'data', 'registros');
+                await addDoc(registrosRef, registroData);
+
+                // UI State: Éxito
+                form.classList.add('hidden');
+                successMsg.classList.remove('hidden');
+            } catch (error) {
+                console.error("Error al guardar:", error);
+                errorMsg.classList.remove('hidden');
+                submitBtn.disabled = false;
+                loader.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
